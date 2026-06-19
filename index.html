@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VORTEX Cold Drink</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#000;
+color:white;
+}
+
+/* Header */
+header{
+background:linear-gradient(90deg,#0057ff,#000,#ffd700);
+padding:15px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+color:#ffd700;
+}
+
+.logo span{
+color:#00bfff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ffd700;
+}
+
+/* Hero Section */
+.hero{
+display:flex;
+justify-content:center;
+align-items:center;
+padding:60px 5%;
+flex-wrap:wrap;
+gap:40px;
+}
+
+.hero-text{
+flex:1;
+min-width:300px;
+}
+
+.hero-text h1{
+font-size:55px;
+color:#ffd700;
+}
+
+.hero-text h3{
+color:#00bfff;
+margin:15px 0;
+}
+
+.hero-text p{
+line-height:1.7;
+margin-bottom:20px;
+}
+
+.btn{
+background:#ffd700;
+color:black;
+padding:14px 28px;
+border:none;
+border-radius:30px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#00bfff;
+color:white;
+}
+
+.hero-img{
+flex:1;
+text-align:center;
+}
+
+.hero-img img{
+max-width:320px;
+width:100%;
+filter:drop-shadow(0px 0px 25px #00bfff);
+}
+
+/* Offers */
+.offer{
+background:#111;
+padding:20px;
+text-align:center;
+}
+
+.offer h2{
+color:#ffd700;
+margin-bottom:15px;
+}
+
+.offer-box{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.discount{
+background:#0057ff;
+padding:20px;
+border-radius:15px;
+width:220px;
+}
+
+/* Products */
+.products{
+padding:60px 5%;
+}
+
+.products h2{
+text-align:center;
+color:#ffd700;
+margin-bottom:40px;
+font-size:40px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#111;
+border-radius:20px;
+overflow:hidden;
+text-align:center;
+padding-bottom:20px;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 20px #00bfff;
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card h3{
+margin:15px 0;
+color:#ffd700;
+}
+
+.price{
+font-size:24px;
+color:#00bfff;
+margin:10px 0;
+}
+
+/* Modal */
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.85);
+justify-content:center;
+align-items:center;
+z-index:1000;
+}
+
+.modal-content{
+background:white;
+color:black;
+padding:30px;
+border-radius:20px;
+width:90%;
+max-width:450px;
+}
+
+.modal-content h2{
+margin-bottom:20px;
+}
+
+.modal-content input,
+.modal-content select{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+.close{
+float:right;
+cursor:pointer;
+font-size:25px;
+}
+
+/* Footer */
+footer{
+background:#111;
+padding:25px;
+text-align:center;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+.hero-text h1{
+font-size:40px;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">VOR<span>TEX</span></div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Offers</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+<h1>VORTEX</h1>
+
+<h3>Sip The Chill, Feel The Thrill</h3>
+
+<p>
+Experience the ultimate refreshing blast with VORTEX Cold Drink.
+Packed with bold fizz, icy freshness and thrilling flavor in every sip.
+</p>
+
+<button class="btn">Order Now</button>
+</div>
+
+<div class="hero-img">
+<img src="https://images.unsplash.com/photo-1629203851122-3726ecdf080e?w=600" alt="Vortex Bottle">
+</div>
+
+</section>
+
+<section class="offer">
+<h2>🔥 Special Offers 🔥</h2>
+
+<div class="offer-box">
+
+<div class="discount">
+<h3>20% OFF</h3>
+<p>On First Purchase</p>
+</div>
+
+<div class="discount">
+<h3>30% OFF</h3>
+<p>Buy 3 Get Extra Discount</p>
+</div>
+
+</div>
+</section>
+
+<section class="products">
+
+<h2>Choose Your VORTEX</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581636625402-29b2a704ef13?w=600">
+<h3>Classic Vortex</h3>
+<div class="price">₹40</div>
+<button class="btn" onclick="openModal()">Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=600">
+<h3>Blue Energy Vortex</h3>
+<div class="price">₹50</div>
+<button class="btn" onclick="openModal()">Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600271886742-f049cd5bba3f?w=600">
+<h3>Lemon Thunder</h3>
+<div class="price">₹45</div>
+<button class="btn" onclick="openModal()">Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581006852262-e4307cf6283a?w=600">
+<h3>Mango Storm</h3>
+<div class="price">₹55</div>
+<button class="btn" onclick="openModal()">Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1582106245687-cbb466a9f07f?w=600">
+<h3>Berry Blast</h3>
+<div class="price">₹60</div>
+<button class="btn" onclick="openModal()">Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=600">
+<h3>Ice Rush Premium</h3>
+<div class="price">₹70</div>
+<button class="btn" onclick="openModal()">Buy Now</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- Purchase Interface -->
+
+<div class="modal" id="buyModal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeModal()">×</span>
+
+<h2>Complete Your Order</h2>
+
+<input type="text" placeholder="Full Name">
+
+<input type="text" placeholder="Mobile Number">
+
+<input type="text" placeholder="Delivery Address">
+
+<select>
+<option>Select Payment Method</option>
+<option>UPI</option>
+<option>Credit Card</option>
+<option>Debit Card</option>
+<option>Cash On Delivery</option>
+</select>
+
+<button class="btn" style="width:100%;margin-top:15px;">
+Confirm Order
+</button>
+
+</div>
+
+</div>
+
+<footer>
+<h3>VORTEX Cold Drink</h3>
+<p>Sip The Chill, Feel The Thrill</p>
+</footer>
+
+<script>
+
+function openModal(){
+document.getElementById("buyModal").style.display="flex";
+}
+
+function closeModal(){
+document.getElementById("buyModal").style.display="none";
+}
+
+window.onclick=function(event){
+let modal=document.getElementById("buyModal");
+if(event.target==modal){
+modal.style.display="none";
+}
+}
+
+</script>
+
+</body>
+</html>
